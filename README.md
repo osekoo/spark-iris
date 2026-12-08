@@ -104,8 +104,8 @@ spark-submit \
     --num-executors 1 \
     --class "MainApp" \
     iris_2.12-0.1.jar \
-    /students/emiasd7/<your_username>/data/Iris.csv \
-    /students/emiasd7/<your_username>/output
+    /students/emiasd8/<your_username>/data/Iris.csv \
+    /students/emiasd8/<your_username>/output
 ```
 
 > `/students/emiasd7/<your_username>/data/Iris.csv` is the HDFS path  
