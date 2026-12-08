@@ -108,8 +108,8 @@ spark-submit \
     /students/emiasd8/<your_username>/output
 ```
 
-> `/students/emiasd7/<your_username>/data/Iris.csv` is the HDFS path  
-> `/students/emiasd7/<your_username>/output` is the HDFS output folder (will be created if it doesn't exist)
+> `/students/emiasd8/<your_username>/data/Iris.csv` is the HDFS path  
+> `/students/emiasd8/<your_username>/output` is the HDFS output folder (will be created if it doesn't exist)
 
 
 ## Notes
