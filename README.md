@@ -116,6 +116,6 @@ spark-submit \
 
 - You can monitor the job via the **Spark UI** by opening a tunnel:
 ```bash
-ssh -p 5022 -i <your_key> <your_username>@ssh.lamsade.dauphine.fr -L 8080:vmhadoopmaster.cluster.lamsade.dauphine.fr:8080
+ssh -p 5022 -i <your_key> <your_username>@ssh.lamsade.dauphine.fr -L 8080:vmhadoopmaster.srv.lamsade.dauphine.fr:8080
 ```
 Then open [http://localhost:8080](http://localhost:8080) in your browser.
